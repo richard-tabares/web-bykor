@@ -1,12 +1,12 @@
 'use client'
 
-import { Mail, MapPin, MessageSquare, CheckCircle2, Loader2 } from 'lucide-react'
+import { Mail, CheckCircle2, Loader2 } from 'lucide-react'
+import { FaWhatsapp } from 'react-icons/fa'
 import { useContactStore } from '@/store/useContactStore'
 
 const CONTACT_INFO = [
-  { icon: Mail, label: 'Correo', value: 'hola@bykor.dev' },
-  { icon: MessageSquare, label: 'WhatsApp', value: '+51 999 888 777' },
-  { icon: MapPin, label: 'Ubicación', value: 'Trabajamos 100% remoto' },
+  { icon: Mail, label: 'Correo', value: 'bykorsoft@gmail.com' },
+  { icon: FaWhatsapp, label: 'WhatsApp', value: '+57 301 327 0026' },
 ]
 
 export default function ContactSection() {
@@ -22,7 +22,7 @@ export default function ContactSection() {
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <div className="grid gap-10 rounded-2xl border border-border bg-card p-6 md:grid-cols-2 md:p-10">
           <div>
-            <span className="text-xs font-semibold uppercase tracking-widest text-primary">
+            <span className="text-sm font-semibold uppercase tracking-widest text-primary">
               Contacto
             </span>
             <h2 className="mt-3 text-balance font-display text-3xl font-bold tracking-tight md:text-4xl">

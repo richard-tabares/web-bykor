@@ -4,20 +4,23 @@
     "title": "Panel de Inventario",
     "category": "Aplicación Web",
     "description": "Dashboard de control de stock y ventas para una cadena de tiendas minoristas.",
-    "image": "/portfolio/inventory-dashboard.png"
+    "image": "/portfolio/inventory-dashboard.png",
+    "url": "#"
   },
   {
     "id": "booking",
     "title": "App de Reservas",
     "category": "Producto Digital",
     "description": "Sistema de agenda y reservas online para una red de clínicas dentales.",
-    "image": "/portfolio/booking-app.png"
+    "image": "/portfolio/booking-app.png",
+    "url": "#"
   },
   {
     "id": "ecommerce",
     "title": "Tienda Corporativa",
     "category": "Sitio Web",
     "description": "Sitio institucional y catálogo de productos para una empresa de distribución.",
-    "image": "/portfolio/ecommerce-site.png"
+    "image": "/portfolio/ecommerce-site.png",
+    "url": "#"
   }
 ]

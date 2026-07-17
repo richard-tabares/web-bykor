@@ -2,6 +2,7 @@
 
 import Image from 'next/image'
 import { motion } from 'framer-motion'
+import { ArrowRight } from 'lucide-react'
 import { SectionHeading } from '@/components/SectionHeading'
 import { contentService } from '@/lib/data/content-service'
 
@@ -25,7 +26,7 @@ export default function PortfolioSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
-              className="group overflow-hidden rounded-xl border border-border bg-card"
+              className="group overflow-hidden rounded-xl border border-border bg-card transition-colors hover:border-primary"
             >
               <div className="relative aspect-[4/3] overflow-hidden border-b border-border">
                 <Image
@@ -46,6 +47,13 @@ export default function PortfolioSection() {
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                   {item.description}
                 </p>
+                <a
+                  href={item.url}
+                  className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary"
+                >
+                  Visitar sitio
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                </a>
               </div>
             </motion.article>
           ))}

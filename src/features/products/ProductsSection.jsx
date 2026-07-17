@@ -29,7 +29,7 @@ export default function ProductsSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
-              className="group flex flex-col rounded-xl border border-border bg-card p-6"
+              className="group flex flex-col rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary"
             >
               <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-secondary text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                 <Icon name={product.icon} className="h-5 w-5" />

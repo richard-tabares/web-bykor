@@ -1,11 +1,11 @@
 import Image from 'next/image'
-import { GitBranch, Link as LinkIcon, AtSign } from 'lucide-react'
+import { FaInstagram, FaFacebook, FaWhatsapp } from 'react-icons/fa'
 import { NAV_LINKS } from '@/data/navigation'
 
 const SOCIALS = [
-  { icon: GitBranch, label: 'GitHub', href: '#' },
-  { icon: LinkIcon, label: 'LinkedIn', href: '#' },
-  { icon: AtSign, label: 'Correo', href: '#' },
+  { icon: FaInstagram, label: 'Instagram', href: 'https://www.instagram.com/bykorsoft/' },
+  { icon: FaFacebook, label: 'Facebook', href: 'https://www.facebook.com/bykorsoft' },
+  { icon: FaWhatsapp, label: 'WhatsApp', href: 'https://wa.me/573013270026' },
 ]
 
 export default function Footer() {
@@ -26,8 +26,7 @@ export default function Footer() {
               />
             </a>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-              Creamos el software que tu negocio necesita para dejar de perder
-              tiempo.
+              Nos mueve construir tecnología útil, moderna y escalable.
             </p>
           </div>
 
@@ -56,6 +55,7 @@ export default function Footer() {
                   href={social.href}
                   aria-label={social.label}
                   className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-border text-muted-foreground transition-colors hover:border-primary hover:text-primary"
+                  target='_blank'
                 >
                   <social.icon className="h-4 w-4" />
                 </a>

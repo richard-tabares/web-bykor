@@ -11,7 +11,7 @@ export default function ProcessSection() {
   return (
     <section
       id="proceso"
-      className="scroll-mt-16 border-t border-border bg-section-alt py-20 md:py-28"
+      className="scroll-mt-16 border-y border-border bg-section-alt py-20 md:py-28"
     >
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
@@ -28,13 +28,13 @@ export default function ProcessSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.4, delay: i * 0.1 }}
-              className="relative rounded-xl border border-border bg-card p-6"
+              className="group relative rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary"
             >
               <div className="flex items-center gap-4">
                 <span className="font-display text-4xl font-bold text-accent">
                   0{step.step}
                 </span>
-                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-secondary text-primary">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-secondary text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
                   <Icon name={step.icon} className="h-5 w-5" />
                 </span>
               </div>
