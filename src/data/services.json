@@ -1,0 +1,38 @@
+[
+  {
+    "id": "custom-dev",
+    "title": "Desarrollo a la medida",
+    "description": "Software hecho para tu operación real, no plantillas genéricas. Automatizamos lo que hoy te quita horas.",
+    "icon": "Code2"
+  },
+  {
+    "id": "web-sites",
+    "title": "Sitios Web",
+    "description": "Sitios corporativos rápidos, responsivos y optimizados para convertir visitantes en clientes.",
+    "icon": "Globe"
+  },
+  {
+    "id": "web-apps",
+    "title": "Aplicaciones Web",
+    "description": "Plataformas y paneles internos que centralizan tu información y tu equipo en un solo lugar.",
+    "icon": "LayoutDashboard"
+  },
+  {
+    "id": "integrations",
+    "title": "Integraciones y APIs",
+    "description": "Conectamos tus herramientas (pagos, CRM, facturación) para que dejen de hablar idiomas distintos.",
+    "icon": "Workflow"
+  },
+  {
+    "id": "automation",
+    "title": "Automatización",
+    "description": "Eliminamos tareas repetitivas con flujos automáticos que trabajan mientras tú te enfocas en crecer.",
+    "icon": "Zap"
+  },
+  {
+    "id": "consulting",
+    "title": "Consultoría Técnica",
+    "description": "Te ayudamos a decidir qué construir, con qué tecnología y en qué orden, sin humo.",
+    "icon": "Lightbulb"
+  }
+]

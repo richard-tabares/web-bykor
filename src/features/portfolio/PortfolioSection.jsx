@@ -1,0 +1,56 @@
+'use client'
+
+import Image from 'next/image'
+import { motion } from 'framer-motion'
+import { SectionHeading } from '@/components/SectionHeading'
+import { contentService } from '@/lib/data/content-service'
+
+const items = contentService.getPortfolio()
+
+export default function PortfolioSection() {
+  return (
+    <section id="portafolio" className="scroll-mt-16 py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-4 md:px-6">
+        <SectionHeading
+          eyebrow="Portafolio"
+          title="Proyectos que ya están al aire"
+          description="Una muestra de lo que hemos construido para negocios que decidieron dejar de perder tiempo."
+        />
+
+        <div className="mt-14 grid gap-6 md:grid-cols-3">
+          {items.map((item, i) => (
+            <motion.article
+              key={item.id}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: i * 0.1 }}
+              className="group overflow-hidden rounded-xl border border-border bg-card"
+            >
+              <div className="relative aspect-[4/3] overflow-hidden border-b border-border">
+                <Image
+                  src={item.image || '/placeholder.svg'}
+                  alt={`Captura del proyecto ${item.title}`}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div className="p-6">
+                <span className="text-xs font-semibold uppercase tracking-widest text-primary">
+                  {item.category}
+                </span>
+                <h3 className="mt-2 font-display text-lg font-semibold">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {item.description}
+                </p>
+              </div>
+            </motion.article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "step": 1,
+    "title": "Nos tomamos un café (virtual)",
+    "description": "Hablamos de tu negocio y del problema real que quieres resolver. Sin tecnicismos innecesarios.",
+    "icon": "Coffee"
+  },
+  {
+    "step": 2,
+    "title": "Prototipo rápido en Figma",
+    "description": "Convertimos la idea en un diseño navegable para que veas y valides antes de escribir una línea de código.",
+    "icon": "PenTool"
+  },
+  {
+    "step": 3,
+    "title": "Código limpio y al aire",
+    "description": "Desarrollamos, probamos y publicamos. Recibes un producto rápido, seguro y fácil de mantener.",
+    "icon": "Rocket"
+  }
+]

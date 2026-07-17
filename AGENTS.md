@@ -1,21 +1,64 @@
 # web-bykor
 
-**Single-package** Vite + React 19 SPA (client-only, no SSR/SSG). ESM throughout (`"type": "module"`).
+**Next.js 16** App Router SPA (server components by default, client components as needed).
 
 ## Commands
 
 | Action | Command |
 |---|---|
-| Dev server (HMR) | `npm run dev` |
-| Build → `dist/` | `npm run build` |
-| Preview build | `npm run preview` |
+| Dev server (Turbopack) | `npm run dev` |
+| Build → `.next/` | `npm run build` |
+| Production start | `npm run start` |
 | Lint | `npm run lint` (ESLint flat config, **no Prettier/TypeScript**) |
 
 No test framework is configured.
 
+## Stack
+
+| Tool | Purpose |
+|---|---|
+| Next.js 16 | Framework (App Router) |
+| Tailwind CSS 3 | Styling (semantic color tokens via CSS variables) |
+| Framer Motion | Scroll reveal animations |
+| Lucide React | Icons (centralized via `src/components/Icon.jsx`) |
+| Zustand | State (nav mobile menu, contact form) |
+| clsx + tailwind-merge | `cn()` utility in `src/lib/utils.js` |
+
+## Architecture
+
+- **Frontend:** Feature-based (`src/features/<name>/`)
+- **Backend:** Layer-based (`src/data/` → `src/lib/data/` → future Supabase)
+- **Styles:** Tailwind utility classes in JSX + `src/app/globals.css` for CSS variables + base layer
+- **Data:** JSON files in `src/data/` (mock), read via `content-repository.js` → `content-service.js` layers
+- **Design tokens:** Defined as CSS variables in `:root` inside `globals.css`, mapped to Tailwind in `tailwind.config.mjs`
+
+## Pages
+
+| Route | File | Description |
+|---|---|---|
+| `/` | `src/app/page.jsx` | One-page SPA: Navbar + Hero + Services + Products + Portfolio + Process + Contact + Footer |
+| 404 | `src/app/not-found.jsx` | Custom 404 |
+
+## Nav links
+
+Inicio, Servicios, Productos, Portafolio, Contacto (defined in `src/data/navigation.js`).
+Proceso es una sección visible en la página pero no aparece en el menú.
+
 ## Quirks
 
-- **React Compiler** is enabled via `@rolldown/plugin-babel` + `babel-plugin-react-compiler`. Slows down dev/build — consider disabling via `?reactCompiler=false` query param if iterating on perf-sensitive code.
-- **Plain CSS only** — no Tailwind, CSS Modules, or CSS-in-JS.
 - **No TypeScript** — pure `.jsx`/`.js`.
 - **Supabase** CLI was initialized (`supabase/` dir exists) but has no migrations or config yet.
+- **Portfolio images** live in `public/portfolio/` (3 PNG screenshots).
+- **Contact form** is placeholder (logs to console, 700ms simulated delay).
+
+### Notes
+
+- Nunca hacer commit sin mi autorizacion explicita antes
+- Los commit siempre en español
+- Nunca modificar el `CONTEXT.md` y `TASKS.md` si mi autorizacion del antes, solo procedes cuando mencione /commit
+
+### Reglas de migraciones
+
+- **NUNCA ejecutar migraciones directamente.** Solo crear el archivo `.sql` en `supabase/migrations/` y reportarlo.
+- las migraciones deben incluir en el nombre la hora, minutos y segundos del momento en que se crea, ejemplo `20260702152000_add_payment_method_and_past_due.sql`
+- **El usuario ejecuta las migraciones manualmente** cuando lo decida.

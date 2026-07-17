@@ -1,0 +1,45 @@
+'use client'
+
+import { motion } from 'framer-motion'
+import { SectionHeading } from '@/components/SectionHeading'
+import { Icon } from '@/components/Icon'
+import { contentService } from '@/lib/data/content-service'
+
+const services = contentService.getServices()
+
+export default function ServicesSection() {
+  return (
+    <section id="servicios" className="scroll-mt-16 py-20 md:py-28">
+      <div className="mx-auto max-w-6xl px-4 md:px-6">
+        <SectionHeading
+          eyebrow="Servicios"
+          title="Lo que hacemos por ti"
+          description="Soluciones concretas para problemas reales. Elegimos la tecnología correcta para cada caso, sin sobre-ingeniería."
+        />
+
+        <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {services.map((service, i) => (
+            <motion.article
+              key={service.id}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.4, delay: i * 0.08 }}
+              className="group rounded-xl border border-border bg-card p-6 transition-colors hover:border-primary"
+            >
+              <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg bg-secondary text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                <Icon name={service.icon} className="h-5 w-5" />
+              </span>
+              <h3 className="mt-5 font-display text-lg font-semibold">
+                {service.title}
+              </h3>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {service.description}
+              </p>
+            </motion.article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}

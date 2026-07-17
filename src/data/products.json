@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gestorpro",
+    "name": "GestorPro",
+    "focus": "Control de inventario y ventas en tiempo real.",
+    "helpsWith": "Ideal para comercios y tiendas que pierden dinero por falta de stock o descontrol en sus ventas diarias.",
+    "cta": { "label": "Ver demo", "href": "#contacto" },
+    "icon": "Boxes"
+  },
+  {
+    "id": "citasfacil",
+    "name": "CitasFácil",
+    "focus": "Agenda y reservas online automatizadas.",
+    "helpsWith": "Para clínicas, salones y consultorios que viven pegados al teléfono coordinando citas manualmente.",
+    "cta": { "label": "Ver demo", "href": "#contacto" },
+    "icon": "CalendarCheck"
+  },
+  {
+    "id": "facturapido",
+    "name": "FactuRápido",
+    "focus": "Facturación electrónica en segundos.",
+    "helpsWith": "Para freelancers y PyMEs que pierden horas cuadrando facturas y reportes al final del mes.",
+    "cta": { "label": "Saber más", "href": "#contacto" },
+    "icon": "ReceiptText"
+  }
+]

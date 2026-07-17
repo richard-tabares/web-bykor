@@ -1,0 +1,80 @@
+'use client'
+
+import { motion } from 'framer-motion'
+import { ArrowRight, Sparkles } from 'lucide-react'
+
+export default function Hero() {
+  return (
+    <section
+      id="inicio"
+      className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28"
+    >
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0 opacity-[0.06]"
+        style={{
+          backgroundImage:
+            'linear-gradient(to right, var(--foreground) 1px, transparent 1px), linear-gradient(to bottom, var(--foreground) 1px, transparent 1px)',
+          backgroundSize: '48px 48px',
+          maskImage:
+            'radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%)',
+        }}
+      />
+
+      <div className="relative mx-auto max-w-6xl px-4 md:px-6">
+        <div className="mx-auto max-w-3xl text-center">
+          <motion.span
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5 }}
+            className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-xs font-medium text-muted-foreground"
+          >
+            <Sparkles className="h-3.5 w-3.5 text-primary" />
+            Software a la medida para tu negocio
+          </motion.span>
+
+          <motion.h1
+            initial={{ opacity: 0, y: 30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.1 }}
+            className="mt-6 text-balance font-display text-4xl font-bold leading-tight tracking-tight md:text-6xl"
+          >
+            Creamos el software que tu negocio necesita para{' '}
+            <span className="text-primary">dejar de perder tiempo.</span>
+          </motion.h1>
+
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.3 }}
+            className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg"
+          >
+            Diseñamos y construimos herramientas digitales rápidas y limpias:
+            desde tu sitio web hasta el sistema que automatiza tu operación.
+          </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.5 }}
+            className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row"
+          >
+            <a
+              href="#contacto"
+              className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 sm:w-auto"
+            >
+              Empezar mi proyecto
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </a>
+            <a
+              href="#servicios"
+              className="inline-flex w-full items-center justify-center rounded-md border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-primary sm:w-auto"
+            >
+              Ver servicios
+            </a>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  )
+}
