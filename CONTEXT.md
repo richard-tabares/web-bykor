@@ -55,7 +55,7 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 
 - Nunca hacer commit sin mi autorizacion explicita antes
 - Los commit siempre en español
-- Nunca modificar el `CONTEXT.md` y `TASKS.md` si mi autorizacion del antes, solo procedes cuando mencione /commit
+- Nunca modificar el `CONTEXT.md` y `TASKS.md` si mi autorizacion del antes, solo procedes cuando mencione /commit, editas `CONTEXT.md` agregando de forma compacta y técnica los nuevos cambios aplicados en la sesión.
 
 ### Reglas de migraciones
 
