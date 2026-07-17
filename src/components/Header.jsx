@@ -1,13 +1,55 @@
 'use client'
 
-import { Menu, X } from 'lucide-react'
+import { useState, useRef, useEffect } from 'react'
+import { Menu, X, ArrowRight, ChevronDown } from 'lucide-react'
 import { FaWhatsapp } from 'react-icons/fa'
 import Image from 'next/image'
 import { NAV_LINKS } from '@/data/navigation'
 import { useNavStore } from '@/store/useNavStore'
+import { contentService } from '@/lib/data/content-service'
+import { Icon } from '@/components/Icon'
+
+const products = contentService.getProducts()
+const productosLink = NAV_LINKS.find((l) => l.megaMenu)
 
 export default function Header() {
   const { isMobileMenuOpen, toggleMobileMenu, closeMobileMenu } = useNavStore()
+  const [activeMegaMenu, setActiveMegaMenu] = useState(false)
+  const [hoveredProduct, setHoveredProduct] = useState(null)
+  const hoverTimeout = useRef(null)
+
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setActiveMegaMenu(false)
+        setHoveredProduct(null)
+      }
+    }
+    if (activeMegaMenu) {
+      document.addEventListener('keydown', onKeyDown)
+      return () => document.removeEventListener('keydown', onKeyDown)
+    }
+  }, [activeMegaMenu])
+
+  const handleMegaMenuEnter = () => {
+    if (hoverTimeout.current) clearTimeout(hoverTimeout.current)
+    setActiveMegaMenu(true)
+    if (!hoveredProduct && products.length > 0) {
+      setHoveredProduct(products[0])
+    }
+  }
+
+  const handleMegaMenuLeave = () => {
+    hoverTimeout.current = setTimeout(() => {
+      setActiveMegaMenu(false)
+      setHoveredProduct(null)
+    }, 300)
+  }
+
+  const closeMegaMenu = () => {
+    setActiveMegaMenu(false)
+    setHoveredProduct(null)
+  }
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-border bg-background/85 backdrop-blur-xl">
@@ -28,12 +70,28 @@ export default function Header() {
 
         <ul className="hidden items-center gap-8 md:flex">
           {NAV_LINKS.map((link) => (
-            <li key={link.href}>
+            <li
+              key={link.href}
+              {...(link.megaMenu
+                ? {
+                    onMouseEnter: handleMegaMenuEnter,
+                    onMouseLeave: handleMegaMenuLeave,
+                  }
+                : {})}
+            >
               <a
                 href={link.href}
-                className="text-sm font-medium text-foreground transition-colors hover:text-primary"
+                onClick={link.megaMenu ? closeMegaMenu : undefined}
+                className="flex items-center gap-0.5 text-sm font-medium text-foreground transition-colors hover:text-primary"
               >
                 {link.label}
+                {link.megaMenu && (
+                  <ChevronDown
+                    className={`h-4 w-4 transition-transform duration-200 ${
+                      activeMegaMenu ? 'rotate-180' : ''
+                    }`}
+                  />
+                )}
               </a>
             </li>
           ))}
@@ -63,6 +121,90 @@ export default function Header() {
           )}
         </button>
       </nav>
+
+      {activeMegaMenu && productosLink && (
+        <div
+          onMouseEnter={handleMegaMenuEnter}
+          onMouseLeave={handleMegaMenuLeave}
+          className="absolute left-0 right-0 top-[calc(100%+10px)] mx-auto max-w-[calc(100%-2rem)] rounded-xl border border-border bg-background/95 backdrop-blur-xl md:max-w-[calc(100%-3rem)] lg:max-w-6xl"
+        >
+          <div className="grid grid-cols-2 ">
+            <div className="bg-background p-8 rounded-l-xl">
+              <div className="mb-4 flex items-center gap-3">
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-secondary text-primary">
+                  <Icon
+                    name={productosLink.megaMenu.icon}
+                    className="h-5 w-5"
+                  />
+                </span>
+                <h3 className="font-display text-lg font-semibold">
+                  {productosLink.megaMenu.title}
+                </h3>
+              </div>
+              <p className="mb-6 text-sm leading-relaxed text-muted-foreground">
+                {productosLink.megaMenu.description}
+              </p>
+              <ul className="space-y-3">
+                {products.map((product) => (
+                  <li key={product.id}>
+                    <button
+                      type="button"
+                      onMouseEnter={() => setHoveredProduct(product)}
+                      className={`flex items-center gap-0.5 text-sm font-medium transition-colors ${
+                        hoveredProduct?.id === product.id
+                          ? 'text-primary'
+                          : 'text-foreground hover:text-primary/80'
+                      }`}
+                    >
+                      {product.name}
+                      {hoveredProduct?.id === product.id && (
+                        <span className="ml-0.5">&gt;</span>
+                      )}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {hoveredProduct && (
+              <div className="relative overflow-hidden bg-section-alt p-8 rounded-r-xl">
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute inset-0 opacity-[0.04]"
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(to right, var(--foreground) 1px, transparent 1px), linear-gradient(to bottom, var(--foreground) 1px, transparent 1px)',
+                    backgroundSize: '48px 48px',
+                    maskImage:
+                      'radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%)',
+                  }}
+                />
+                <div className="relative z-10">
+                  <h3 className="mb-4 font-display text-lg font-semibold">
+                    {hoveredProduct.name}
+                  </h3>
+                  <ul className="space-y-3">
+                    {hoveredProduct.features?.map((feature, i) => (
+                      <li key={i} className="flex items-center gap-3">
+                        <span className="inline-flex h-2 w-2 shrink-0 rounded-full bg-primary" />
+                        <span className="text-sm text-muted-foreground">
+                          {feature}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={hoveredProduct.cta.href}
+                    className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary"
+                  >
+                    {hoveredProduct.cta.label}
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </a>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
 
       {isMobileMenuOpen && (
         <div className="border-t border-border bg-background md:hidden">

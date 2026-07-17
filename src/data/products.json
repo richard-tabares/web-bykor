@@ -5,7 +5,12 @@
     "focus": "Control de inventario y ventas en tiempo real.",
     "helpsWith": "Ideal para comercios y tiendas que pierden dinero por falta de stock o descontrol en sus ventas diarias.",
     "cta": { "label": "Ver demo", "href": "#contacto" },
-    "icon": "Boxes"
+    "icon": "Boxes",
+    "features": [
+      "Control de inventario en tiempo real",
+      "Gestión de ventas y facturación",
+      "Reportes automáticos de stock"
+    ]
   },
   {
     "id": "citasfacil",
@@ -13,7 +18,12 @@
     "focus": "Agenda y reservas online automatizadas.",
     "helpsWith": "Para clínicas, salones y consultorios que viven pegados al teléfono coordinando citas manualmente.",
     "cta": { "label": "Ver demo", "href": "#contacto" },
-    "icon": "CalendarCheck"
+    "icon": "CalendarCheck",
+    "features": [
+      "Reservas online 24/7",
+      "Sincronización automática de agenda",
+      "Recordatorios inteligentes a clientes"
+    ]
   },
   {
     "id": "facturapido",
@@ -21,6 +31,11 @@
     "focus": "Facturación electrónica en segundos.",
     "helpsWith": "Para freelancers y PyMEs que pierden horas cuadrando facturas y reportes al final del mes.",
     "cta": { "label": "Saber más", "href": "#contacto" },
-    "icon": "ReceiptText"
+    "icon": "ReceiptText",
+    "features": [
+      "Facturación electrónica DIAN",
+      "Plantillas personalizables",
+      "Reportes financieros automáticos"
+    ]
   }
 ]
