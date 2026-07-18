@@ -1,7 +1,32 @@
 [
   {
-    "id": "sistema-pos",
+    "id": 1,
     "name": "Sistema POS",
+    "description": "Una plataforma en la nube, rápida y ultra intuitiva para que controles tu negocio desde el celular, la tablet o la compu, estés donde estés.111",
+    "features": [
+      {
+        "title": "Facturación y Órdenes al vuelo",
+        "text": "Factura rápido, fluido y sin trabas. ¿Llegaron varios clientes a la vez? Gestiona múltiples ventas simultáneas y deja pedidos en espera sin perder el hilo."
+      },
+      {
+        "title": "Inventario bajo control y en vivo",
+        "text": "Monitorea tu stock y los movimientos de mercancía en tiempo real. Administra precios, categorías y variantes de productos sin dolor de cabeza."
+      },
+      {
+        "title": "El control total en tu pantalla",
+        "text": "Un panel de control con gráficos, KPIs y reportes dinámicos para que veas cuánto estás vendiendo y tomes decisiones con datos reales, no al ojímetro."
+      },
+      {
+        "title": "Seguridad y Soporte",
+        "text": "Define roles y permisos seguros para tus cajeros, supervisores y administradores. Y relájate: si te trabas con algo, te damos asistencia técnica directa por WhatsApp y correo."
+      }
+    ],
+    "cta": { "label": "Solicitar una Demo Gratis", "href": "#contacto" },
+    "icon": "Boxes"
+  },
+  {
+    "id": 2,
+    "name": "Fasty app",
     "description": "Una plataforma en la nube, rápida y ultra intuitiva para que controles tu negocio desde el celular, la tablet o la compu, estés donde estés.",
     "features": [
       {

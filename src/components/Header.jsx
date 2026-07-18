@@ -187,7 +187,7 @@ export default function Header() {
                       <li key={i} className="flex items-center gap-3">
                         <span className="inline-flex h-2 w-2 shrink-0 rounded-full bg-primary" />
                         <span className="text-sm text-muted-foreground">
-                          {feature}
+                          {feature.title}
                         </span>
                       </li>
                     ))}

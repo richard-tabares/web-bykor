@@ -71,3 +71,5 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Productos:** reestructurado de 3 productos genéricos a 1 POS con 4 tarjetas de features en grid 2×2 + CTA primario "Solicitar Demo" y secundario "Más información" (href vacío)
 - **Servicios:** reemplazados 6 servicios por 5 (nuevos: Venta de Hardware, Soporte Técnico; eliminados: Apps Web, Integraciones, Automatización)
 - **Proceso:** textos actualizados en paso 2 y 3 de `process.json` + heading de sección
+- **Portafolio:** reemplazados 3 proyectos mock por 2 reales (richardtabares.dev, e-comerxpro.com) con imágenes nuevas; enlace "Visitar sitio" abre en nueva pestaña
+- **Footer:** línea de crédito "Hecho con 🤍 por Richard Tabares" comentada; bottom bar centrado (`justify-between` → `justify-center`)
