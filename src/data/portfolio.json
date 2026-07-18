@@ -1,26 +1,18 @@
 [
   {
-    "id": "inventory",
-    "title": "Panel de Inventario",
-    "category": "Aplicación Web",
-    "description": "Dashboard de control de stock y ventas para una cadena de tiendas minoristas.",
-    "image": "/portfolio/inventory-dashboard.png",
-    "url": "#"
+    "id": 1,
+    "title": "Portafolio Web Premium",
+    "category": "Portafolio",
+    "description": "Diseño de marca personal con estética moderna, optimizado para exponer habilidades y proyectos con una navegación impecable.",
+    "image": "/portfolio/richardtabaresdev.png",
+    "url": "https://richardtabares.dev/"
   },
   {
-    "id": "booking",
-    "title": "App de Reservas",
-    "category": "Producto Digital",
-    "description": "Sistema de agenda y reservas online para una red de clínicas dentales.",
-    "image": "/portfolio/booking-app.png",
-    "url": "#"
-  },
-  {
-    "id": "ecommerce",
-    "title": "Tienda Corporativa",
-    "category": "Sitio Web",
-    "description": "Sitio institucional y catálogo de productos para una empresa de distribución.",
-    "image": "/portfolio/ecommerce-site.png",
-    "url": "#"
+    "id": 2,
+    "title": "E-comerX PRO — Tienda Virtual",
+    "category": "eCommerce",
+    "description": "Plataforma comercial robusta desarrollada con WordPress y WooCommerce, con menús dinámicos, campos personalizados en el checkout y automatización de envíos logísticos.",
+    "image": "/portfolio/ecomerxpro.png",
+    "url": "https://e-comerxpro.com/"
   }
 ]

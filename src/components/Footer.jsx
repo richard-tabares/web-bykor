@@ -79,11 +79,11 @@ export default function Footer() {
           </nav>
         </div>
 
-        <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row">
+        <div className="mt-10 flex flex-col items-center justify-center gap-3 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row">
           <p>&copy; {year} Bykor. Todos los derechos reservados.</p>
-          <p>Hecho con 🤍 por <a href="https://richardtabares.dev/" target='_blank' className="text-accent hover:underline">
+          {/* <p>Hecho con 🤍 por <a href="https://richardtabares.dev/" target='_blank' className="text-accent hover:underline">
             Richard Tabares
-          </a> </p>
+          </a> </p> */}
         </div>
       </div>
     </footer>
