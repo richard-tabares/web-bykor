@@ -7,14 +7,14 @@
   },
   {
     "step": 2,
-    "title": "Prototipo rápido en Figma",
-    "description": "Convertimos la idea en un diseño navegable para que veas y valides antes de escribir una línea de código.",
+    "title": "Prototipamos rápido",
+    "description": "Creamos un prototipo interactivo. Así puedes ver, tocar y validar cómo va a funcionar tu software antes de que tiremos la primera línea de código.",
     "icon": "PenTool"
   },
   {
     "step": 3,
     "title": "Código limpio y al aire",
-    "description": "Desarrollamos, probamos y publicamos. Recibes un producto rápido, seguro y fácil de mantener.",
+    "description": "Programamos una solución robusta, rápida y segura. Hacemos las pruebas necesarias, la lanzamos al aire y te acompañamos en el proceso. ¡Listo para operar!",
     "icon": "Rocket"
   }
 ]

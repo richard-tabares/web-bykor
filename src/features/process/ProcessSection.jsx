@@ -16,8 +16,8 @@ export default function ProcessSection() {
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
           eyebrow="Proceso"
-          title="Sin vueltas, en 3 pasos"
-          description="Un camino claro desde tu idea hasta el producto funcionando. Sin sorpresas ni jerga innecesaria."
+          title="Sin vueltas y sin rodeos, en 3 pasos"
+          description="Olvídate de la jerga técnica aburrida y las reuniones infinitas. Nos enfocamos en llevar tu idea al mundo real de la forma más rápida y eficiente posible"
         />
 
         <div className="mt-14 grid gap-6 md:grid-cols-3">

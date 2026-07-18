@@ -4,14 +4,14 @@
 -[] agregar cotizar en linea
 
 ## Por hacer
--[] Actualiza informacion general
 -[] seccion dedica a cada producto
 
 ## En progreso
--[] mover las rede sociales a debajo del logo del footer
--[] agregar otra seccion en el foot de Productos
+-[] Actualiza informacion general
 
 ## Finalizado
+-[x] mover las rede sociales a debajo del logo del footer
+-[x] agregar otra seccion en el foot de Productos
 -[x] el menu producto debe desplegar el listado de productos, tipo mega mene:
 -[x] los titulos de las secciones un poco mas grandes
 -[x] agregar el mismo hover de servicios a proceso

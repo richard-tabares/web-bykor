@@ -30,7 +30,7 @@ export default function Hero() {
             className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-1.5 text-xs font-medium text-muted-foreground"
           >
             <Sparkles className="h-3.5 w-3.5 text-primary" />
-            Software a la medida para tu negocio
+            Tu aliado tecnológico integral
           </motion.span>
 
           <motion.h1
@@ -40,7 +40,7 @@ export default function Hero() {
             className="mt-6 text-balance font-display text-4xl font-bold leading-tight tracking-tight md:text-6xl"
           >
             Creamos el software que tu negocio necesita para{' '}
-            <span className="text-primary">dejar de perder tiempo.</span>
+            <span className="text-primary">dejar de camellar el doble.</span>
           </motion.h1>
 
           <motion.p
@@ -49,8 +49,9 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-muted-foreground md:text-lg"
           >
-            Diseñamos y construimos herramientas digitales rápidas y limpias:
-            desde tu sitio web hasta el sistema que automatiza tu operación.
+            Desarrollamos aplicaciones a la medida, creamos sitios web brutales,
+            te equipamos con el mejor hardware y te automatizamos la vida. Sin rodeos,
+            sin tecnicismos raros y con código de alto nivel.
           </motion.p>
 
           <motion.div
@@ -63,14 +64,14 @@ export default function Hero() {
               href="#contacto"
               className="group inline-flex w-full items-center justify-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 sm:w-auto"
             >
-              Empezar mi proyecto
+              ¡Hablemos de tu proyecto!
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
             <a
-              href="#servicios"
+              href="#productos"
               className="inline-flex w-full items-center justify-center rounded-md border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-primary sm:w-auto"
             >
-              Ver servicios
+              Ver nuestro POS
             </a>
           </motion.div>
         </div>

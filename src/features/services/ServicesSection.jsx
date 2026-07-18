@@ -13,8 +13,8 @@ export default function ServicesSection() {
       <div className="mx-auto max-w-6xl px-4 md:px-6">
         <SectionHeading
           eyebrow="Servicios"
-          title="Lo que hacemos por ti"
-          description="Soluciones concretas para problemas reales. Elegimos la tecnología correcta para cada caso, sin sobre-ingeniería."
+          title="¿En qué más te damos una mano?"
+          description="No nos quedamos quietos. Si tu empresa necesita tecnología, nosotros la construimos, la configuramos o la conseguimos."
         />
 
         <div className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

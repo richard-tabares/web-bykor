@@ -1,38 +1,32 @@
 [
   {
     "id": "custom-dev",
-    "title": "Desarrollo a la medida",
-    "description": "Software hecho para tu operación real, no plantillas genéricas. Automatizamos lo que hoy te quita horas.",
+    "title": "Desarrollo de Software a la Medida",
+    "description": "¿Tienes una idea o un problema único? Diseñamos y programamos aplicaciones web, plataformas y SaaS desde cero, pensados para escalar y aguantar alto tráfico.",
     "icon": "Code2"
   },
   {
     "id": "web-sites",
-    "title": "Sitios Web",
-    "description": "Sitios corporativos rápidos, responsivos y optimizados para convertir visitantes en clientes.",
+    "title": "Sitios Web Brutales",
+    "description": "Tu vitrina en el mundo digital. Creamos páginas web modernas, rápidas, optimizadas para Google y pensadas para que tus clientes te contacten de una.",
     "icon": "Globe"
   },
   {
-    "id": "web-apps",
-    "title": "Aplicaciones Web",
-    "description": "Plataformas y paneles internos que centralizan tu información y tu equipo en un solo lugar.",
-    "icon": "LayoutDashboard"
-  },
-  {
-    "id": "integrations",
-    "title": "Integraciones y APIs",
-    "description": "Conectamos tus herramientas (pagos, CRM, facturación) para que dejen de hablar idiomas distintos.",
-    "icon": "Workflow"
-  },
-  {
-    "id": "automation",
-    "title": "Automatización",
-    "description": "Eliminamos tareas repetitivas con flujos automáticos que trabajan mientras tú te enfocas en crecer.",
-    "icon": "Zap"
-  },
-  {
     "id": "consulting",
-    "title": "Consultoría Técnica",
-    "description": "Te ayudamos a decidir qué construir, con qué tecnología y en qué orden, sin humo.",
+    "title": "Consultorías Técnicas",
+    "description": "No gastes plata a ciegas. Te asesoramos sobre qué tecnologías usar, cómo optimizar tus procesos actuales y cómo estructurar tus proyectos de software.",
     "icon": "Lightbulb"
+  },
+  {
+    "id": "venta-hardware",
+    "title": "Venta de Hardware",
+    "description": "Te armamos el combo completo. Te vendemos los equipos tecnológicos, computadores y periféricos ideales que tu negocio necesita para operar al 100%.",
+    "icon": "Rocket"
+  },
+  {
+    "id": "soporte-tecnico",
+    "title": "Soporte Técnico",
+    "description": "La tecnología a veces molesta, pero para eso estamos nosotros. Te respaldamos con soporte técnico confiable para que tus sistemas nunca dejen de camellar.",
+    "icon": "Zap"
   }
 ]
