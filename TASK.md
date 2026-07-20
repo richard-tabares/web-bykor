@@ -5,6 +5,7 @@
 
 ## Por hacer
 -[] seccion dedica a cada producto
+-[] el formularioa de contacto debe mandar a whatsapp
 
 ## En progreso
 -[] Actualiza informacion general
