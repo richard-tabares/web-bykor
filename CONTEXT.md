@@ -67,6 +67,7 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 
 ## Últimos cambios
 
+- **Netlify:** configurado despliegue con `@netlify/plugin-nextjs@5.15.12` + `netlify.toml` (build command, plugin)
 - **Contacto:** formulario funcional vía Resend (`POST /api/contact`), validación de email client+server, campo de teléfono opcional, links cliqueables a WhatsApp y mailto, estado de error con fallback a WhatsApp
 - **Hero:** textos actualizados (badge, título, subtítulo, CTAs) + href CTA secundario → `#productos`
 - **Productos:** refactorizado a grid de cards compactas (md:grid-cols-2) con icono, features como lista bullet con check, y CTAs por producto; soporta N productos
