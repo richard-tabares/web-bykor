@@ -49,7 +49,7 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **No TypeScript** — pure `.jsx`/`.js`.
 - **Supabase** CLI was initialized (`supabase/` dir exists) but has no migrations or config yet.
 - **Portfolio images** live in `public/portfolio/` (3 PNG screenshots).
-- **Contact form** is placeholder (logs to console, 700ms simulated delay).
+- **Contact form** sends email via Resend (`POST /api/contact`), Zustand state machine (`idle | submitting | success | error`), email + phone fields.
 
 
 ### Notes
@@ -67,6 +67,7 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 
 ## Últimos cambios
 
+- **Contacto:** formulario funcional vía Resend (`POST /api/contact`), validación de email client+server, campo de teléfono opcional, links cliqueables a WhatsApp y mailto, estado de error con fallback a WhatsApp
 - **Hero:** textos actualizados (badge, título, subtítulo, CTAs) + href CTA secundario → `#productos`
 - **Productos:** refactorizado a grid de cards compactas (md:grid-cols-2) con icono, features como lista bullet con check, y CTAs por producto; soporta N productos
 - **Servicios:** reemplazados 6 servicios por 5 (nuevos: Venta de Hardware, Soporte Técnico; eliminados: Apps Web, Integraciones, Automatización)
