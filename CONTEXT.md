@@ -68,7 +68,7 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 ## Últimos cambios
 
 - **Hero:** textos actualizados (badge, título, subtítulo, CTAs) + href CTA secundario → `#productos`
-- **Productos:** reestructurado a POS con 4 tarjetas de features en grid 2×2 + CTA primario "Solicitar Demo" y secundario "Más información" (href vacío); se permite agregar N productos, actualmente 2 (POS + Fasty app)
+- **Productos:** refactorizado a grid de cards compactas (md:grid-cols-2) con icono, features como lista bullet con check, y CTAs por producto; soporta N productos
 - **Servicios:** reemplazados 6 servicios por 5 (nuevos: Venta de Hardware, Soporte Técnico; eliminados: Apps Web, Integraciones, Automatización)
 - **Proceso:** textos actualizados en paso 2 y 3 de `process.json` + heading de sección
 - **Portafolio:** reemplazados 3 proyectos mock por 2 reales (richardtabares.dev, e-comerxpro.com) con imágenes nuevas; enlace "Visitar sitio" abre en nueva pestaña

@@ -2,7 +2,7 @@
 
 import { create } from 'zustand'
 
-const emptyForm = { name: '', email: '', message: '' }
+const emptyForm = { name: '', email: '', phone: '', message: '' }
 
 export const useContactStore = create((set, get) => ({
   form: { ...emptyForm },
@@ -12,9 +12,17 @@ export const useContactStore = create((set, get) => ({
   submit: async () => {
     set({ status: 'submitting' })
     const { form } = get()
-    console.log('Contact submission:', form)
-    await new Promise((resolve) => setTimeout(resolve, 700))
-    set({ status: 'success' })
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      })
+      if (!res.ok) throw new Error('Error al enviar')
+      set({ status: 'success' })
+    } catch {
+      set({ status: 'error' })
+    }
   },
   reset: () => set({ form: { ...emptyForm }, status: 'idle' }),
 }))

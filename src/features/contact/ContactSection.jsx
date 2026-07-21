@@ -1,19 +1,41 @@
 'use client'
 
+import { useState } from 'react'
 import { Mail, CheckCircle2, Loader2 } from 'lucide-react'
 import { FaWhatsapp } from 'react-icons/fa'
 import { useContactStore } from '@/store/useContactStore'
 
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
 const CONTACT_INFO = [
-  { icon: Mail, label: 'Correo', value: 'bykorsoft@gmail.com' },
-  { icon: FaWhatsapp, label: 'WhatsApp', value: '+57 301 327 0026' },
+  {
+    icon: Mail,
+    label: 'Correo',
+    value: 'bykorsoft@gmail.com',
+    href: 'mailto:bykorsoft@gmail.com',
+  },
+  {
+    icon: FaWhatsapp,
+    label: 'WhatsApp',
+    value: '+57 301 327 0026',
+    href: 'https://wa.me/573013270026',
+    target: '_blank',
+  },
 ]
 
 export default function ContactSection() {
   const { form, status, setField, submit, reset } = useContactStore()
+  const [emailError, setEmailError] = useState(false)
+
+  const validateEmail = (value) => {
+    const valid = EMAIL_REGEX.test(value)
+    setEmailError(value.length > 0 && !valid)
+    return valid
+  }
 
   const onSubmit = (e) => {
     e.preventDefault()
+    if (!validateEmail(form.email)) return
     submit()
   }
 
@@ -43,7 +65,14 @@ export default function ContactSection() {
                     <p className="text-xs text-muted-foreground">
                       {item.label}
                     </p>
-                    <p className="text-sm font-medium">{item.value}</p>
+                    <a
+                      href={item.href}
+                      target={item.target}
+                      rel={item.target === '_blank' ? 'noopener noreferrer' : undefined}
+                      className="text-sm font-medium transition-colors hover:text-primary"
+                    >
+                      {item.value}
+                    </a>
                   </div>
                 </li>
               ))}
@@ -93,8 +122,32 @@ export default function ContactSection() {
                     type="email"
                     required
                     value={form.email}
-                    onChange={(e) => setField('email', e.target.value)}
+                    onChange={(e) => {
+                      setField('email', e.target.value)
+                      if (emailError) validateEmail(e.target.value)
+                    }}
+                    onBlur={(e) => validateEmail(e.target.value)}
                     placeholder="tu@correo.com"
+                    className={`w-full rounded-md border bg-background px-3 py-2.5 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary ${
+                      emailError ? 'border-red-400' : 'border-input'
+                    }`}
+                  />
+                  {emailError && (
+                    <p className="mt-1 text-xs text-red-400">
+                      Ingresa un correo válido
+                    </p>
+                  )}
+                </div>
+                <div>
+                  <label htmlFor="phone" className="mb-1.5 block text-sm font-medium">
+                    Teléfono <span className="text-muted-foreground">(opcional)</span>
+                  </label>
+                  <input
+                    id="phone"
+                    type="tel"
+                    value={form.phone}
+                    onChange={(e) => setField('phone', e.target.value)}
+                    placeholder="Tu celular"
                     className="w-full rounded-md border border-input bg-background px-3 py-2.5 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary"
                   />
                 </div>
@@ -112,6 +165,20 @@ export default function ContactSection() {
                     className="w-full resize-none rounded-md border border-input bg-background px-3 py-2.5 text-sm outline-none transition-colors placeholder:text-muted-foreground focus:border-primary"
                   />
                 </div>
+                {status === 'error' && (
+                  <p className="text-sm text-red-400">
+                    Algo salió mal. Intenta de nuevo o escríbenos directo por{' '}
+                    <a
+                      href="https://wa.me/573013270026"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline transition-colors hover:text-primary"
+                    >
+                      WhatsApp
+                    </a>
+                    .
+                  </p>
+                )}
                 <button
                   type="submit"
                   disabled={status === 'submitting'}
