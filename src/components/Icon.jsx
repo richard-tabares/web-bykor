@@ -11,6 +11,8 @@ import {
   Coffee,
   PenTool,
   Rocket,
+  Receipt,
+  Monitor,
 } from 'lucide-react'
 
 const icons = {
@@ -26,6 +28,8 @@ const icons = {
   Coffee,
   PenTool,
   Rocket,
+  Receipt,
+  Monitor,
 }
 
 export function Icon({ name, ...props }) {

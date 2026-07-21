@@ -10,19 +10,23 @@ import { contentService } from '@/lib/data/content-service'
 import { Icon } from '@/components/Icon'
 
 const products = contentService.getProducts()
-const productosLink = NAV_LINKS.find((l) => l.megaMenu)
+const services = contentService.getServices()
+const productosLink = NAV_LINKS.find((l) => l.href === '#productos')
+const serviciosLink = NAV_LINKS.find((l) => l.href === '#servicios')
 
 export default function Header() {
   const { isMobileMenuOpen, toggleMobileMenu, closeMobileMenu } = useNavStore()
-  const [activeMegaMenu, setActiveMegaMenu] = useState(false)
+  const [activeMegaMenu, setActiveMegaMenu] = useState(null)
   const [hoveredProduct, setHoveredProduct] = useState(null)
+  const [hoveredService, setHoveredService] = useState(null)
   const hoverTimeout = useRef(null)
 
   useEffect(() => {
     const onKeyDown = (e) => {
       if (e.key === 'Escape') {
-        setActiveMegaMenu(false)
+        setActiveMegaMenu(null)
         setHoveredProduct(null)
+        setHoveredService(null)
       }
     }
     if (activeMegaMenu) {
@@ -31,24 +35,29 @@ export default function Header() {
     }
   }, [activeMegaMenu])
 
-  const handleMegaMenuEnter = () => {
+  const handleMegaMenuEnter = (menu) => {
     if (hoverTimeout.current) clearTimeout(hoverTimeout.current)
-    setActiveMegaMenu(true)
-    if (!hoveredProduct && products.length > 0) {
+    setActiveMegaMenu(menu)
+    if (menu === '#productos' && !hoveredProduct && products.length > 0) {
       setHoveredProduct(products[0])
+    }
+    if (menu === '#servicios' && !hoveredService && services.length > 0) {
+      setHoveredService(services[0])
     }
   }
 
   const handleMegaMenuLeave = () => {
     hoverTimeout.current = setTimeout(() => {
-      setActiveMegaMenu(false)
+      setActiveMegaMenu(null)
       setHoveredProduct(null)
+      setHoveredService(null)
     }, 300)
   }
 
   const closeMegaMenu = () => {
-    setActiveMegaMenu(false)
+    setActiveMegaMenu(null)
     setHoveredProduct(null)
+    setHoveredService(null)
   }
 
   return (
@@ -74,7 +83,7 @@ export default function Header() {
               key={link.href}
               {...(link.megaMenu
                 ? {
-                    onMouseEnter: handleMegaMenuEnter,
+                    onMouseEnter: () => handleMegaMenuEnter(link.href),
                     onMouseLeave: handleMegaMenuLeave,
                   }
                 : {})}
@@ -88,7 +97,7 @@ export default function Header() {
                 {link.megaMenu && (
                   <ChevronDown
                     className={`h-4 w-4 transition-transform duration-200 ${
-                      activeMegaMenu ? 'rotate-180' : ''
+                      activeMegaMenu === link.href ? 'rotate-180' : ''
                     }`}
                   />
                 )}
@@ -122,9 +131,9 @@ export default function Header() {
         </button>
       </nav>
 
-      {activeMegaMenu && productosLink && (
+      {activeMegaMenu === '#productos' && productosLink && (
         <div
-          onMouseEnter={handleMegaMenuEnter}
+          onMouseEnter={() => handleMegaMenuEnter('#productos')}
           onMouseLeave={handleMegaMenuLeave}
           className="absolute left-0 right-0 top-[calc(100%+10px)] mx-auto max-w-[calc(100%-2rem)] rounded-xl border border-border bg-background/95 backdrop-blur-xl md:max-w-[calc(100%-3rem)] lg:max-w-6xl"
         >
@@ -197,6 +206,90 @@ export default function Header() {
                     className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary"
                   >
                     {hoveredProduct.cta.label}
+                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                  </a>
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
+
+      {activeMegaMenu === '#servicios' && serviciosLink && (
+        <div
+          onMouseEnter={() => handleMegaMenuEnter('#servicios')}
+          onMouseLeave={handleMegaMenuLeave}
+          className="absolute left-0 right-0 top-[calc(100%+10px)] mx-auto max-w-[calc(100%-2rem)] rounded-xl border border-border bg-background/95 backdrop-blur-xl md:max-w-[calc(100%-3rem)] lg:max-w-6xl"
+        >
+          <div className="grid grid-cols-2">
+            <div className="bg-background p-8 rounded-l-xl">
+              <div className="mb-4 flex items-center gap-3">
+                <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-secondary text-primary">
+                  <Icon
+                    name={serviciosLink.megaMenu.icon}
+                    className="h-5 w-5"
+                  />
+                </span>
+                <h3 className="font-display text-lg font-semibold">
+                  {serviciosLink.megaMenu.title}
+                </h3>
+              </div>
+              <p className="mb-6 text-sm leading-relaxed text-muted-foreground">
+                {serviciosLink.megaMenu.description}
+              </p>
+              <ul className="space-y-3">
+                {services.map((service) => (
+                  <li key={service.id}>
+                    <button
+                      type="button"
+                      onMouseEnter={() => setHoveredService(service)}
+                      className={`flex items-center gap-0.5 text-sm font-medium transition-colors ${
+                        hoveredService?.id === service.id
+                          ? 'text-primary'
+                          : 'text-foreground hover:text-primary/80'
+                      }`}
+                    >
+                      {service.title}
+                      {hoveredService?.id === service.id && (
+                        <span className="ml-0.5">&gt;</span>
+                      )}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            {hoveredService && (
+              <div className="relative overflow-hidden bg-section-alt p-8 rounded-r-xl">
+                <div
+                  aria-hidden
+                  className="pointer-events-none absolute inset-0 opacity-[0.04]"
+                  style={{
+                    backgroundImage:
+                      'linear-gradient(to right, var(--foreground) 1px, transparent 1px), linear-gradient(to bottom, var(--foreground) 1px, transparent 1px)',
+                    backgroundSize: '48px 48px',
+                    maskImage:
+                      'radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%)',
+                  }}
+                />
+                <div className="relative z-10">
+                  <h3 className="mb-4 font-display text-lg font-semibold">
+                    {hoveredService.title}
+                  </h3>
+                  <ul className="space-y-3">
+                    {hoveredService.features?.map((feature, i) => (
+                      <li key={i} className="flex items-center gap-3">
+                        <span className="inline-flex h-2 w-2 shrink-0 rounded-full bg-primary" />
+                        <span className="text-sm text-muted-foreground">
+                          {feature.title}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={hoveredService.cta.href}
+                    className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary"
+                  >
+                    {hoveredService.cta.label}
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </a>
                 </div>

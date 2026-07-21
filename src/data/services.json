@@ -2,31 +2,169 @@
   {
     "id": "custom-dev",
     "title": "Desarrollo de Software a la Medida",
-    "description": "¿Tienes una idea o un problema único? Diseñamos y programamos aplicaciones web, plataformas y SaaS desde cero, pensados para escalar y aguantar alto tráfico.",
-    "icon": "Code2"
+    "description": "¿Tienes una idea o un problema único? Diseñamos y programamos aplicaciones web, plataformas y SaaS desde cero, pensados para escalar y aguantar alto tráfico sin despeinarse.",
+    "icon": "Code2",
+    "features": [
+      {
+        "title": "Análisis de Requerimientos",
+        "text": "Entendemos tu negocio y el dolor de cabeza real que quieres resolver antes de tirar la primera línea de código."
+      },
+      {
+        "title": "Arquitectura a Medida",
+        "text": "Diseñamos una estructura sólida, rápida y escalable que se adapta exactamente a lo que necesitas."
+      },
+      {
+        "title": "Desarrollo Ágil",
+        "text": "Entregas parciales y avance continuo para que veas tu producto tomar vida desde la primera semana."
+      },
+      {
+        "title": "Despliegue y Mantenimiento",
+        "text": "Montamos todo en la nube, lo dejamos listo para operar y te respaldamos para que nunca pares de camellar."
+      }
+    ],
+    "cta": {
+      "label": "Cotizar mi Software",
+      "href": "#contacto"
+    }
   },
   {
     "id": "web-sites",
     "title": "Sitios Web Brutales",
-    "description": "Tu vitrina en el mundo digital. Creamos páginas web modernas, rápidas, optimizadas para Google y pensadas para que tus clientes te contacten de una.",
-    "icon": "Globe"
+    "description": "Tu vitrina principal en el mundo digital. Creamos páginas web modernas, rápidas, optimizadas para Google y pensadas para que tus clientes te contacten de una.",
+    "icon": "Globe",
+    "features": [
+      {
+        "title": "Diseño Moderno y UI/UX",
+        "text": "Interfaces limpias, atractivas y alineadas con tu marca que enganchan a tus visitantes a primera vista."
+      },
+      {
+        "title": "Optimizado para SEO",
+        "text": "Tu sitio aparece en Google de forma orgánica para que la gente te encuentre sin rodeos."
+      },
+      {
+        "title": "Carga Ultrarrápida",
+        "text": "Velocidad de carga en milisegundos para que tus clientes no se frustren y se vayan con la competencia."
+      },
+      {
+        "title": "100% Responsive",
+        "text": "Se ve e interactúa de forma impecable en celulares, tablets y computadores."
+      }
+    ],
+    "cta": {
+      "label": "Quiero mi Sitio Web",
+      "href": "#contacto"
+    }
   },
   {
     "id": "consulting",
     "title": "Consultorías Técnicas",
-    "description": "No gastes plata a ciegas. Te asesoramos sobre qué tecnologías usar, cómo optimizar tus procesos actuales y cómo estructurar tus proyectos de software.",
-    "icon": "Lightbulb"
+    "description": "No gastes plata a ciegas. Te asesoramos sobre qué tecnologías usar, cómo optimizar tus procesos actuales y cómo estructurar tus proyectos sin tecnicismos raros.",
+    "icon": "Lightbulb",
+    "features": [
+      {
+        "title": "Auditoría Tecnológica",
+        "text": "Evaluamos tu sistema actual, detectamos fallas, cuellos de botella y te mostramos cómo mejorarlo."
+      },
+      {
+        "title": "Recomendación de Stack",
+        "text": "Te decimos exactamente qué herramientas y lenguajes usar en tu proyecto, sin sesgos ni modas."
+      },
+      {
+        "title": "Optimización de Procesos",
+        "text": "Identificamos las tareas aburridas de tu operación que se pueden automatizar con tecnología."
+      },
+      {
+        "title": "Estructura de Proyectos",
+        "text": "Te ayudamos a planificar la arquitectura y el mapa de desarrollo antes de que inviertas un solo peso."
+      }
+    ],
+    "cta": {
+      "label": "Agendar Consultoría",
+      "href": "#contacto"
+    }
   },
   {
-    "id": "venta-hardware",
-    "title": "Venta de Hardware",
-    "description": "Te armamos el combo completo. Te vendemos los equipos tecnológicos, computadores y periféricos ideales que tu negocio necesita para operar al 100%.",
-    "icon": "Rocket"
+    "id": "equipos-pos",
+    "title": "Equipos y Periféricos POS",
+    "description": "Te equipamos el punto de venta al 100%. Te vendemos los periféricos ideales y compatibles con tu sistema de facturación para que vendas rápido y sin interrupciones.",
+    "icon": "Receipt",
+    "features": [
+      {
+        "title": "Impresoras Térmicas",
+        "text": "Impresoras de tiquetes ultra rápidas, con conexión USB, Red o Bluetooth para facturar al vuelo."
+      },
+      {
+        "title": "Lectores y Cajones Monederos",
+        "text": "Lectores de código de barras 1D/2D y cajones monederos de alta resistencia para tu caja."
+      },
+      {
+        "title": "Tablets y Pantallas Táctiles",
+        "text": "Equipos robustos e interactivos para meseros, cajeros y puntos de cobro en mostrador."
+      },
+      {
+        "title": "Instalación y Configuración",
+        "text": "Te dejamos todos los periféricos conectados y probados en tu negocio, listos para facturar."
+      }
+    ],
+    "cta": {
+      "label": "Cotizar Kit POS",
+      "href": "#contacto"
+    }
+  },
+  {
+    "id": "venta-computadores",
+    "title": "Computadores (Empresas, Hogar & Gaming)",
+    "description": "Te vendemos y armamos la máquina que de verdad necesitas. Computadores corporativos para tu oficina, de rendimiento para el hogar o setups potentes para Gaming.",
+    "icon": "Monitor",
+    "features": [
+      {
+        "title": "Equipos Corporativos",
+        "text": "Laptops y PCs de escritorio optimizados para trabajo pesado, oficina y productividad."
+      },
+      {
+        "title": "Setups Gaming & Diseño",
+        "text": "Computadores ensamblados a la medida con tarjetas gráficas y procesadores para alto rendimiento."
+      },
+      {
+        "title": "Garantía y Respaldo Real",
+        "text": "Todos los componentes cuentan con garantía oficial de fábrica para que compres con total confianza."
+      },
+      {
+        "title": "Configuración y Optimización",
+        "text": "Entregamos el equipo listo con sistema operativo, drivers optimizados y programas esenciales instalados."
+      }
+    ],
+    "cta": {
+      "label": "Cotizar Computador",
+      "href": "#contacto"
+    }
   },
   {
     "id": "soporte-tecnico",
-    "title": "Soporte Técnico",
-    "description": "La tecnología a veces molesta, pero para eso estamos nosotros. Te respaldamos con soporte técnico confiable para que tus sistemas nunca dejen de camellar.",
-    "icon": "Zap"
+    "title": "Soporte Técnico Confiable",
+    "description": "La tecnología a veces molesta, pero para eso estamos nosotros. Te respaldamos con soporte técnico rápido para que tus sistemas nunca dejen de camellar.",
+    "icon": "Zap",
+    "features": [
+      {
+        "title": "Asistencia Remota Inmediata",
+        "text": "Nos conectamos al instante para solucionar problemas de software, impresoras y configuraciones sin hacerte esperar."
+      },
+      {
+        "title": "Soporte Presencial",
+        "text": "Vamos a tu local u oficina cuando la cosa se pone seria y hay que meterle mano directo a los equipos."
+      },
+      {
+        "title": "Monitoreo Preventivo",
+        "text": "Revisiones y mantenimientos periódicos para anticiparnos a las fallas antes de que detengan tu venta."
+      },
+      {
+        "title": "Respaldo y Seguridad",
+        "text": "Protegemos tus datos y configuramos copias de seguridad para que nunca pierdas la información de tu negocio."
+      }
+    ],
+    "cta": {
+      "label": "Solicitar Soporte",
+      "href": "#contacto"
+    }
   }
 ]

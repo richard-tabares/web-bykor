@@ -5,12 +5,13 @@
 
 ## Por hacer
 -[] seccion dedica a cada producto
--[] el formularioa de contacto debe mandar a whatsapp
+-[] crea un megamenu para el menu de servicios con el mismo estilo que el menu de productos
 
 ## En progreso
--[] Actualiza informacion general
 
 ## Finalizado
+-[x] el formularioa de contacto debe mandar correo a bykorsoft
+-[x] Actualiza informacion general
 -[x] mover las rede sociales a debajo del logo del footer
 -[x] agregar otra seccion en el foot de Productos
 -[x] el menu producto debe desplegar el listado de productos, tipo mega mene:

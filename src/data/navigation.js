@@ -1,6 +1,15 @@
 export const NAV_LINKS = [
   { label: 'Inicio', href: '#inicio' },
-  { label: 'Servicios', href: '#servicios' },
+  {
+    label: 'Servicios',
+    href: '#servicios',
+    megaMenu: {
+      icon: 'Zap',
+      title: 'Servicios',
+      description:
+        'Todo lo que tu negocio necesita en tecnología, sin vueltas ni letra chica.',
+    },
+  },
   {
     label: 'Productos',
     href: '#productos',
