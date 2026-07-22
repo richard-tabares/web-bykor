@@ -75,3 +75,7 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Proceso:** textos actualizados en paso 2 y 3 de `process.json` + heading de sección
 - **Portafolio:** reemplazados 3 proyectos mock por 2 reales (richardtabares.dev, e-comerxpro.com) con imágenes nuevas; enlace "Visitar sitio" abre en nueva pestaña
 - **Footer:** línea de crédito "Hecho con 🤍 por Richard Tabares" comentada; bottom bar centrado (`justify-between` → `justify-center`)
+- **Header:** refactorizado para soportar múltiples megamenús (`activeMegaMenu` pasa de `boolean` a `string | null`); agregado megamenu de Servicios (grid 2 columnas con lista + detalle features/CTA)
+- **Servicios data:** enriquecido `services.json` con `features[]` (4 items) y `cta` por servicio; reemplazado "Venta de Hardware" por "Equipos y Periféricos POS" y "Computadores (Empresas, Hogar & Gaming)"
+- **Icon:** agregados `Receipt` y `Monitor` al mapa de iconos de Lucide
+- **Nav:** agregado `megaMenu` al link de Servicios en `navigation.js`

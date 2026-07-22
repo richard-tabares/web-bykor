@@ -159,12 +159,13 @@ export default function Header() {
                     <button
                       type="button"
                       onMouseEnter={() => setHoveredProduct(product)}
-                      className={`flex items-center gap-0.5 text-sm font-medium transition-colors ${
+                      className={`flex items-center gap-2 text-sm font-medium transition-colors ${
                         hoveredProduct?.id === product.id
                           ? 'text-primary'
                           : 'text-foreground hover:text-primary/80'
                       }`}
                     >
+                      <Icon name={product.icon} className="h-4 w-4 shrink-0" />
                       {product.name}
                       {hoveredProduct?.id === product.id && (
                         <span className="ml-0.5">&gt;</span>
@@ -243,12 +244,13 @@ export default function Header() {
                     <button
                       type="button"
                       onMouseEnter={() => setHoveredService(service)}
-                      className={`flex items-center gap-0.5 text-sm font-medium transition-colors ${
+                      className={`flex items-center gap-2 text-sm font-medium transition-colors ${
                         hoveredService?.id === service.id
                           ? 'text-primary'
                           : 'text-foreground hover:text-primary/80'
                       }`}
                     >
+                      <Icon name={service.icon} className="h-4 w-4 shrink-0" />
                       {service.title}
                       {hoveredService?.id === service.id && (
                         <span className="ml-0.5">&gt;</span>

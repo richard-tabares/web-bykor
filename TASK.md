@@ -5,11 +5,13 @@
 
 ## Por hacer
 -[] seccion dedica a cada producto
--[] crea un megamenu para el menu de servicios con el mismo estilo que el menu de productos
+-[] cotizador en linea
+-[] 
 
 ## En progreso
 
 ## Finalizado
+-[x] crea un megamenu para el menu de servicios con el mismo estilo que el menu de productos
 -[x] el formularioa de contacto debe mandar correo a bykorsoft
 -[x] Actualiza informacion general
 -[x] mover las rede sociales a debajo del logo del footer
