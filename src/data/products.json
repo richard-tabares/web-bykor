@@ -21,7 +21,8 @@
         "text": "Define roles y permisos seguros para tus cajeros, supervisores y administradores. Y relájate: si te trabas con algo, te damos asistencia técnica directa por WhatsApp y correo."
       }
     ],
-    "cta": { "label": "Solicitar una Demo Gratis", "href": "/#contacto" },
+    "cta": { "label": "Más información", "href": "/productos/pos" },
+    "ctaSecondary": { "label": "Demo Gratis", "href": "/#contacto" },
     "icon": "Boxes"
   }
 ]

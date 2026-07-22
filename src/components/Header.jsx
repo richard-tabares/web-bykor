@@ -202,13 +202,22 @@ export default function Header() {
                       </li>
                     ))}
                   </ul>
-                  <a
-                    href={hoveredProduct.cta.href}
-                    className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary"
-                  >
-                    {hoveredProduct.cta.label}
-                    <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-                  </a>
+                  <div className="mt-6 flex flex-row gap-3">
+                    <a
+                      href={hoveredProduct.cta.href}
+                      className="group inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
+                    >
+                      {hoveredProduct.cta.label}
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    </a>
+                    <a
+                      href={hoveredProduct.ctaSecondary.href}
+                      className="group inline-flex items-center justify-center gap-2 rounded-md border border-border px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
+                    >
+                      {hoveredProduct.ctaSecondary.label}
+                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                    </a>
+                  </div>
                 </div>
               </div>
             )}
