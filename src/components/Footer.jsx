@@ -17,7 +17,7 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-12 md:px-6">
         <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
           <div className="max-w-xs">
-            <a href="#inicio">
+            <a href="/#inicio">
               <Image
                 src="/logo-bykor-complete.svg"
                 alt="Bykor"
@@ -68,7 +68,7 @@ export default function Footer() {
               {PRODUCTS.map((product) => (
                 <li key={product.id}>
                   <a
-                    href="#productos"
+                    href="/#productos"
                     className="text-sm text-muted-foreground transition-colors hover:text-primary"
                   >
                     {product.name}

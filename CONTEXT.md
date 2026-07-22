@@ -79,3 +79,4 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Servicios data:** enriquecido `services.json` con `features[]` (4 items) y `cta` por servicio; reemplazado "Venta de Hardware" por "Equipos y Periféricos POS" y "Computadores (Empresas, Hogar & Gaming)"
 - **Icon:** agregados `Receipt` y `Monitor` al mapa de iconos de Lucide
 - **Nav:** agregado `megaMenu` al link de Servicios en `navigation.js`
+- **Header:** agregados iconos Lucide a items de listas en megamenús de productos y servicios (columna izquierda); `gap-0.5` → `gap-2`

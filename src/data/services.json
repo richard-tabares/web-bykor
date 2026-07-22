@@ -24,7 +24,7 @@
     ],
     "cta": {
       "label": "Cotizar mi Software",
-      "href": "#contacto"
+      "href": "/#contacto"
     }
   },
   {
@@ -52,7 +52,7 @@
     ],
     "cta": {
       "label": "Quiero mi Sitio Web",
-      "href": "#contacto"
+      "href": "/#contacto"
     }
   },
   {
@@ -80,7 +80,7 @@
     ],
     "cta": {
       "label": "Agendar Consultoría",
-      "href": "#contacto"
+      "href": "/#contacto"
     }
   },
   {
@@ -108,7 +108,7 @@
     ],
     "cta": {
       "label": "Cotizar Kit POS",
-      "href": "#contacto"
+      "href": "/#contacto"
     }
   },
   {
@@ -136,7 +136,7 @@
     ],
     "cta": {
       "label": "Cotizar Computador",
-      "href": "#contacto"
+      "href": "/#contacto"
     }
   },
   {
@@ -164,7 +164,7 @@
     ],
     "cta": {
       "label": "Solicitar Soporte",
-      "href": "#contacto"
+      "href": "/#contacto"
     }
   }
 ]

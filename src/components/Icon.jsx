@@ -13,6 +13,17 @@ import {
   Rocket,
   Receipt,
   Monitor,
+  Smartphone,
+  Cloud,
+  Printer,
+  Clock,
+  ShoppingCart,
+  Package,
+  BarChart3,
+  Shield,
+  Tablet,
+  XCircle,
+  CheckCircle2,
 } from 'lucide-react'
 
 const icons = {
@@ -30,6 +41,17 @@ const icons = {
   Rocket,
   Receipt,
   Monitor,
+  Smartphone,
+  Cloud,
+  Printer,
+  Clock,
+  ShoppingCart,
+  Package,
+  BarChart3,
+  Shield,
+  Tablet,
+  XCircle,
+  CheckCircle2,
 }
 
 export function Icon({ name, ...props }) {

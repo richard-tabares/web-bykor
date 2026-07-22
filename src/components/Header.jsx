@@ -11,8 +11,8 @@ import { Icon } from '@/components/Icon'
 
 const products = contentService.getProducts()
 const services = contentService.getServices()
-const productosLink = NAV_LINKS.find((l) => l.href === '#productos')
-const serviciosLink = NAV_LINKS.find((l) => l.href === '#servicios')
+const productosLink = NAV_LINKS.find((l) => l.href === '/#productos')
+const serviciosLink = NAV_LINKS.find((l) => l.href === '/#servicios')
 
 export default function Header() {
   const { isMobileMenuOpen, toggleMobileMenu, closeMobileMenu } = useNavStore()
@@ -38,10 +38,10 @@ export default function Header() {
   const handleMegaMenuEnter = (menu) => {
     if (hoverTimeout.current) clearTimeout(hoverTimeout.current)
     setActiveMegaMenu(menu)
-    if (menu === '#productos' && !hoveredProduct && products.length > 0) {
+    if (menu === '/#productos' && !hoveredProduct && products.length > 0) {
       setHoveredProduct(products[0])
     }
-    if (menu === '#servicios' && !hoveredService && services.length > 0) {
+    if (menu === '/#servicios' && !hoveredService && services.length > 0) {
       setHoveredService(services[0])
     }
   }
@@ -131,14 +131,14 @@ export default function Header() {
         </button>
       </nav>
 
-      {activeMegaMenu === '#productos' && productosLink && (
+      {activeMegaMenu === '/#productos' && productosLink && (
         <div
-          onMouseEnter={() => handleMegaMenuEnter('#productos')}
-          onMouseLeave={handleMegaMenuLeave}
-          className="absolute left-0 right-0 top-[calc(100%+10px)] mx-auto max-w-[calc(100%-2rem)] rounded-xl border border-border bg-background/95 backdrop-blur-xl md:max-w-[calc(100%-3rem)] lg:max-w-6xl"
-        >
-          <div className="grid grid-cols-2 ">
-            <div className="bg-background p-8 rounded-l-xl">
+      onMouseEnter={() => handleMegaMenuEnter('/#productos')}
+      onMouseLeave={handleMegaMenuLeave}
+      className="absolute left-0 right-0 top-[calc(100%+10px)] mx-auto max-w-[calc(100%-2rem)] rounded-xl border border-border bg-background/95 backdrop-blur-xl md:max-w-[calc(100%-3rem)] lg:max-w-6xl"
+    >
+      <div className="grid grid-cols-2 ">
+        <div className="bg-background p-8 rounded-l-xl">
               <div className="mb-4 flex items-center gap-3">
                 <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-secondary text-primary">
                   <Icon
@@ -216,14 +216,14 @@ export default function Header() {
         </div>
       )}
 
-      {activeMegaMenu === '#servicios' && serviciosLink && (
+      {activeMegaMenu === '/#servicios' && serviciosLink && (
         <div
-          onMouseEnter={() => handleMegaMenuEnter('#servicios')}
-          onMouseLeave={handleMegaMenuLeave}
-          className="absolute left-0 right-0 top-[calc(100%+10px)] mx-auto max-w-[calc(100%-2rem)] rounded-xl border border-border bg-background/95 backdrop-blur-xl md:max-w-[calc(100%-3rem)] lg:max-w-6xl"
-        >
-          <div className="grid grid-cols-2">
-            <div className="bg-background p-8 rounded-l-xl">
+      onMouseEnter={() => handleMegaMenuEnter('/#servicios')}
+      onMouseLeave={handleMegaMenuLeave}
+      className="absolute left-0 right-0 top-[calc(100%+10px)] mx-auto max-w-[calc(100%-2rem)] rounded-xl border border-border bg-background/95 backdrop-blur-xl md:max-w-[calc(100%-3rem)] lg:max-w-6xl"
+    >
+      <div className="grid grid-cols-2">
+        <div className="bg-background p-8 rounded-l-xl">
               <div className="mb-4 flex items-center gap-3">
                 <span className="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-secondary text-primary">
                   <Icon

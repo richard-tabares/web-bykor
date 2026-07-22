@@ -1,8 +1,8 @@
 export const NAV_LINKS = [
-  { label: 'Inicio', href: '#inicio' },
+  { label: 'Inicio', href: '/#inicio' },
   {
     label: 'Servicios',
-    href: '#servicios',
+    href: '/#servicios',
     megaMenu: {
       icon: 'Zap',
       title: 'Servicios',
@@ -12,7 +12,7 @@ export const NAV_LINKS = [
   },
   {
     label: 'Productos',
-    href: '#productos',
+    href: '/#productos',
     megaMenu: {
       icon: 'Boxes',
       title: 'Productos',
@@ -20,6 +20,6 @@ export const NAV_LINKS = [
         'Soluciones propias que resuelven el día a día de negocios como el tuyo.',
     },
   },
-  { label: 'Portafolio', href: '#portafolio' },
-  { label: 'Contacto', href: '#contacto' },
+  { label: 'Portafolio', href: '/#portafolio' },
+  { label: 'Contacto', href: '/#contacto' },
 ]
