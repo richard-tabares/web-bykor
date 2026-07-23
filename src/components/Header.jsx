@@ -23,7 +23,31 @@ export default function Header() {
   const [hoveredProduct, setHoveredProduct] = useState(null)
   const [hoveredService, setHoveredService] = useState(null)
   const [expandedMobileSection, setExpandedMobileSection] = useState(null)
+  const [activeSection, setActiveSection] = useState('inicio')
   const hoverTimeout = useRef(null)
+
+  useEffect(() => {
+    if (pathname !== '/') return
+    const sectionIds = ['inicio', 'servicios', 'productos', 'portafolio', 'contacto']
+    const elements = sectionIds.map((id) => document.getElementById(id)).filter(Boolean)
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const intersecting = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)
+        if (intersecting.length > 0) {
+          setActiveSection(intersecting[0].target.id)
+        }
+      },
+      { rootMargin: '-80px 0px -50% 0px', threshold: 0 }
+    )
+    elements.forEach((el) => observer.observe(el))
+    return () => observer.disconnect()
+  }, [pathname])
+
+  useEffect(() => {
+    if (pathname === '/productos/pos') setActiveSection('productos')
+  }, [pathname])
 
   useEffect(() => {
     const onKeyDown = (e) => {
@@ -95,7 +119,11 @@ export default function Header() {
               <a
                 href={link.href}
                 onClick={link.megaMenu ? closeMegaMenu : undefined}
-                className="flex items-center gap-0.5 text-sm font-medium text-foreground transition-colors hover:text-primary"
+                className={`flex items-center gap-0.5 text-sm font-medium transition-colors ${
+                      activeSection === link.href.replace('/#', '')
+                        ? 'text-accent'
+                        : 'text-foreground hover:text-primary'
+                    }`}
               >
                 {link.label}
                 {link.megaMenu && (
@@ -339,7 +367,11 @@ export default function Header() {
                         expandedMobileSection === link.href ? null : link.href
                       )
                     }
-                    className="flex w-full items-center justify-between py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                    className={`flex w-full items-center justify-between py-3 text-sm font-medium transition-colors ${
+                        activeSection === link.href.replace('/#', '')
+                          ? 'text-accent'
+                          : 'text-muted-foreground hover:text-primary'
+                      }`}
                   >
                     {link.label}
                     <ChevronDown
@@ -375,7 +407,11 @@ export default function Header() {
                   <a
                     href={link.href}
                     onClick={closeMobileMenu}
-                    className="block py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                    className={`block py-3 text-sm font-medium transition-colors ${
+                        activeSection === link.href.replace('/#', '')
+                          ? 'text-accent'
+                          : 'text-muted-foreground hover:text-primary'
+                      }`}
                   >
                     {link.label}
                   </a>

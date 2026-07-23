@@ -70,7 +70,7 @@ export default function Hero() {
               href="/#productos"
               className="inline-flex w-full items-center justify-center rounded-md border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-primary sm:w-auto"
             >
-              Ver nuestro POS
+              Ver nuestro Sistema POS
             </a>
           </motion.div>
         </div>
