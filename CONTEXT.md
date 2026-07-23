@@ -95,3 +95,9 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Products:** renombrado "Sistema POS" → "DynoPOS" en `products.json`; resaltado nombre de marca en mockup del hero POS (`font-bold text-accent`)
 - **Header:** nav links cambian a `text-accent` según sección visible vía IntersectionObserver (`rootMargin: -80px 0px -50% 0px`); en `/productos/pos` se marca "Productos" como activo
 - **Hero:** CTA secundario actualizado de "Ver nuestro POS" → "Ver nuestro Sistema POS"
+- **SEO global (`layout.jsx`):** agregado `metadataBase`, Open Graph (`og:title,description,image,locale,siteName,type`), Twitter Cards (`summary_large_image`), `apple-touch-icon`, `canonical`, `robots`, y JSON-LD `Organization` con `contactPoint` y `sameAs`
+- **SEO POS (`/productos/pos`):** metadata propia con title/description/OG/canonical + JSON-LD `SoftwareApplication` + `Offer` (3 planes)
+- **FAQ Schema (`PosFaq.jsx`):** JSON-LD `FAQPage` con `mainEntity` para 10 preguntas
+- **Sitemap (`app/sitemap.js`):** generación dinámica con rutas `/` y `/productos/pos`
+- **robots.txt:** creado con `Allow: /` + `Sitemap`
+- **404 (`not-found.jsx`):** metadata con `title` propio

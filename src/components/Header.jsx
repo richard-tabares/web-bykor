@@ -256,6 +256,8 @@ export default function Header() {
                     </a>
                     <a
                       href={hoveredProduct.ctaSecondary.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="group inline-flex items-center justify-center gap-2 rounded-md border border-border px-4 py-2.5 text-sm font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
                     >
                       {hoveredProduct.ctaSecondary.label}

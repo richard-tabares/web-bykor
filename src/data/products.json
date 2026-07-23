@@ -22,7 +22,7 @@
       }
     ],
     "cta": { "label": "Más información", "href": "/productos/pos" },
-    "ctaSecondary": { "label": "Demo Gratis", "href": "/#contacto" },
+    "ctaSecondary": { "label": "Demo Gratis", "href": "https://wa.me/573013270026" },
     "icon": "Boxes"
   }
 ]
