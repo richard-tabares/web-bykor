@@ -22,6 +22,7 @@ export default function Header() {
   const [activeMegaMenu, setActiveMegaMenu] = useState(null)
   const [hoveredProduct, setHoveredProduct] = useState(null)
   const [hoveredService, setHoveredService] = useState(null)
+  const [expandedMobileSection, setExpandedMobileSection] = useState(null)
   const hoverTimeout = useRef(null)
 
   useEffect(() => {
@@ -326,19 +327,61 @@ export default function Header() {
       )}
 
       {isMobileMenuOpen && (
-        <div className="border-t border-border bg-background md:hidden">
+        <div className="min-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-border bg-background md:hidden">
           <ul className="flex flex-col px-4 py-2">
-            {NAV_LINKS.map((link) => (
-              <li key={link.href}>
-                <a
-                  href={link.href}
-                  onClick={closeMobileMenu}
-                  className="block py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
-                >
-                  {link.label}
-                </a>
-              </li>
-            ))}
+            {NAV_LINKS.map((link) =>
+              link.megaMenu ? (
+                <li key={link.href}>
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setExpandedMobileSection(
+                        expandedMobileSection === link.href ? null : link.href
+                      )
+                    }
+                    className="flex w-full items-center justify-between py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                  >
+                    {link.label}
+                    <ChevronDown
+                      className={`h-4 w-4 transition-transform duration-200 ${
+                        expandedMobileSection === link.href ? 'rotate-180' : ''
+                      }`}
+                    />
+                  </button>
+                  {expandedMobileSection === link.href && (
+                    <div className="ml-4 space-y-1 pb-3">
+                      {(link.href === '/#productos'
+                        ? products
+                        : services
+                      ).map((item) => (
+                        <a
+                          key={item.id}
+                          href={item.cta.href}
+                          onClick={closeMobileMenu}
+                          className="flex items-center gap-2 rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-card hover:text-primary"
+                        >
+                          <Icon
+                            name={item.icon}
+                            className="h-4 w-4 shrink-0"
+                          />
+                          {item.name || item.title}
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </li>
+              ) : (
+                <li key={link.href}>
+                  <a
+                    href={link.href}
+                    onClick={closeMobileMenu}
+                    className="block py-3 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              )
+            )}
             {isPosPage && (
               <li className="py-1">
                 <a
@@ -358,9 +401,9 @@ export default function Header() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={closeMobileMenu}
-                className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-center text-sm font-semibold text-primary-foreground"
+                className="flex w-full items-center justify-center gap-2 rounded-md bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
               >
-                <FaWhatsapp className="mr-2 h-4 w-4" />
+                <FaWhatsapp className="h-4 w-4" />
                 Hablemos
               </a>
             </li>

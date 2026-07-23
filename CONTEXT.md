@@ -90,3 +90,4 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **POS Pricing:** reestructurado a plan único con 3 periodicidades (Mensual $39.000, Trimestral $99.900 destacado, Anual $359.000); eliminado toggle; CTAs a `pos.bykor.co/signup`
 - **POS FAQ:** ampliado de 4 a 10 preguntas; eliminada pregunta sobre internet
 - **POS CTA:** sombra reemplazada por `border-accent`; botones intercambiados ("Crear Cuenta" primario, "Agendar Demo" secundario)
+- **Header:** botón "Registrarse" condicional a `usePathname() === '/productos/pos'`; eliminado "Más información" de ProductsSection
