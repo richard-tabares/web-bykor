@@ -13,7 +13,7 @@ const features = [
   },
   {
     icon: Package,
-    title: 'Inventario e Insumos en Vivo',
+    title: 'Inventario en Tiempo Real',
     description:
       'Control de stock en tiempo real, alertas de stock mínimo, gestión de variantes (tallas/sabores) y productos compuestos.',
   },
@@ -21,7 +21,7 @@ const features = [
     icon: BarChart3,
     title: 'Métricas y Reportes Dinámicos',
     description:
-      'Dashboard interactivo con KPIs de ventas del día, productos más vendidos, horas pico y reportes exportables en Excel/PDF.',
+      'Dashboard interactivo con KPIs de ventas del día, productos más vendidos y reportes exportables en Excel/PDF.',
   },
   {
     icon: Shield,

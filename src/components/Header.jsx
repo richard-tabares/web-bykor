@@ -106,15 +106,25 @@ export default function Header() {
           ))}
         </ul>
 
-        <a
-          href="https://wa.me/573013270026"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hidden rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 md:inline-flex"
-        >
-          <FaWhatsapp className="mr-2 h-4 w-4" />
-          Hablemos
-        </a>
+        <div className="hidden items-center gap-2 md:flex">
+          <a
+            href="https://pos.bykor.co/signup"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center rounded-md border border-border px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:border-primary"
+          >
+            Registrarse
+          </a>
+          <a
+            href="https://wa.me/573013270026"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
+          >
+            <FaWhatsapp className="mr-2 h-4 w-4" />
+            Hablemos
+          </a>
+        </div>
 
         <button
           type="button"
@@ -324,7 +334,18 @@ export default function Header() {
                 </a>
               </li>
             ))}
-            <li className="py-3">
+            <li className="py-1">
+              <a
+                href="https://pos.bykor.co/signup"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={closeMobileMenu}
+                className="block rounded-md border border-border px-4 py-2 text-center text-sm font-semibold text-foreground transition-colors hover:border-primary"
+              >
+                Registrarse
+              </a>
+            </li>
+            <li className="py-1">
               <a
                 href="https://wa.me/573013270026"
                 target="_blank"

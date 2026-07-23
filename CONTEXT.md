@@ -81,3 +81,4 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Nav:** agregado `megaMenu` al link de Servicios en `navigation.js`
 - **Header:** agregados iconos Lucide a items de listas en megamenús de productos y servicios (columna izquierda); `gap-0.5` → `gap-2`
 - **POS Page:** nueva página `/productos/pos` con 8 componentes (Hero con mockup tablet, Stats bar, Comparativa Antes/DynoPOS, Features grid, Hardware banner cross-selling, Pricing con toggle mensual/anual y 3 planes, FAQ accordion, CTA banner neón con WhatsApp); 11 iconos Lucide agregados a `Icon.jsx`; hash links migrados a absolutos (`/#seccion`) para navegación multi-página; "Más información" en ProductsSection apunta a `/productos/pos`
+- **Header:** reemplazado CTA único por dos botones en fila ("Más información" → `/productos/pos` + "Demo Gratis" → `/#contacto`) en megamenú de productos; agregado campo `ctaSecondary` a `products.json`

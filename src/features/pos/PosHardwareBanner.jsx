@@ -17,11 +17,6 @@ export default function PosHardwareBanner() {
           <div
             aria-hidden
             className="pointer-events-none absolute inset-0 opacity-[0.04]"
-            style={{
-              backgroundImage:
-                'linear-gradient(to right, var(--foreground) 1px, transparent 1px), linear-gradient(to bottom, var(--foreground) 1px, transparent 1px)',
-              backgroundSize: '48px 48px',
-            }}
           />
           <div className="relative flex flex-col items-center gap-6 text-center md:flex-row md:text-left">
             <span className="inline-flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-secondary text-primary">
@@ -43,7 +38,7 @@ export default function PosHardwareBanner() {
               rel="noopener noreferrer"
               className="group inline-flex shrink-0 items-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
             >
-              Cotizar Kit de Hardware POS 🖨️
+              Cotizar Kit de Hardware POS
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
           </div>

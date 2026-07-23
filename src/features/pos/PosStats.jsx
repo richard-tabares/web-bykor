@@ -6,22 +6,22 @@ import { Zap, Smartphone, Cloud, Printer } from 'lucide-react'
 const stats = [
   {
     icon: Zap,
-    value: '⚡ 0.5s',
+    value: '0.5s',
     label: 'Tiempo promedio por facturación',
   },
   {
     icon: Smartphone,
-    value: '📱 100% Multi-dispositivo',
-    label: 'Android, iOS, Windows, Mac',
+    value: '100% Multi-dispositivo',
+    label: 'Android, iOS, Windows, Mac, Linux',
   },
   {
     icon: Cloud,
-    value: '🌐 100% En la nube',
+    value: '100% En la nube',
     label: 'Tus datos e inventario siempre seguros',
   },
   {
     icon: Printer,
-    value: '🖨️ Hardware Compatible',
+    value: 'Hardware Compatible',
     label: 'Impresoras térmicas (USB/BT), lectores y cajones',
   },
 ]

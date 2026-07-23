@@ -8,11 +8,10 @@ export default function PosHero() {
     <section className="relative overflow-hidden pt-32 pb-20 md:pt-40 md:pb-28">
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 opacity-[0.06]"
+        className="pointer-events-none absolute inset-0 opacity-[0.12]"
         style={{
           backgroundImage:
-            'linear-gradient(to right, var(--foreground) 1px, transparent 1px), linear-gradient(to bottom, var(--foreground) 1px, transparent 1px)',
-          backgroundSize: '48px 48px',
+            "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48'%3E%3Crect x='0' y='0' width='3' height='3' fill='%2300ffff'/%3E%3C/svg%3E\")",
           maskImage:
             'radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%)',
         }}
@@ -59,17 +58,18 @@ export default function PosHero() {
               className="mt-9 flex flex-col gap-3 sm:flex-row"
             >
               <a
-                href="/#contacto"
-                className="group inline-flex items-center justify-center gap-2 rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
+                href="https://pos.bykor.co/signup"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90"
               >
-                Probar Demo Gratis 🚀
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+                Crear Cuenta
               </a>
               <a
                 href="#precios"
                 className="inline-flex items-center justify-center rounded-md border border-border bg-card px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:border-primary"
               >
-                Ver Planes y Precios 💵
+                Ver Planes y Precios
               </a>
             </motion.div>
           </div>
@@ -82,7 +82,7 @@ export default function PosHero() {
           >
             <div className="relative mx-auto aspect-[4/3] max-w-md rounded-2xl border border-border bg-card p-4 shadow-2xl shadow-primary/5">
               <div className="mb-4 flex items-center justify-between text-xs text-muted-foreground">
-                <span>DynoPOS v2.0</span>
+                <span>DynoPOS</span>
                 <div className="flex items-center gap-2">
                   <span className="inline-flex h-1.5 w-1.5 rounded-full bg-green-400" />
                   En línea
@@ -119,12 +119,12 @@ export default function PosHero() {
                 </div>
               </div>
               <div className="mt-4 flex items-center justify-center gap-1">
-                <Smartphone className="h-3 w-3 text-muted-foreground" />
+                <Smartphone className="h-3 w-3 text-accent" />
                 <span className="text-[10px] text-muted-foreground">
                   Multi-dispositivo
                 </span>
                 <span className="mx-2 text-muted-foreground">·</span>
-                <Monitor className="h-3 w-3 text-muted-foreground" />
+                <Monitor className="h-3 w-3 text-accent" />
                 <span className="text-[10px] text-muted-foreground">Sincronizado</span>
               </div>
             </div>
