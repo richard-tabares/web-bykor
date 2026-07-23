@@ -4,6 +4,7 @@ import { useState, useRef, useEffect } from 'react'
 import { Menu, X, ArrowRight, ChevronDown } from 'lucide-react'
 import { FaWhatsapp } from 'react-icons/fa'
 import Image from 'next/image'
+import { usePathname } from 'next/navigation'
 import { NAV_LINKS } from '@/data/navigation'
 import { useNavStore } from '@/store/useNavStore'
 import { contentService } from '@/lib/data/content-service'
@@ -15,6 +16,8 @@ const productosLink = NAV_LINKS.find((l) => l.href === '/#productos')
 const serviciosLink = NAV_LINKS.find((l) => l.href === '/#servicios')
 
 export default function Header() {
+  const pathname = usePathname()
+  const isPosPage = pathname === '/productos/pos'
   const { isMobileMenuOpen, toggleMobileMenu, closeMobileMenu } = useNavStore()
   const [activeMegaMenu, setActiveMegaMenu] = useState(null)
   const [hoveredProduct, setHoveredProduct] = useState(null)
@@ -107,14 +110,16 @@ export default function Header() {
         </ul>
 
         <div className="hidden items-center gap-2 md:flex">
-          <a
-            href="https://pos.bykor.co/signup"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center rounded-md border border-border px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:border-primary"
-          >
-            Registrarse
-          </a>
+          {isPosPage && (
+            <a
+              href="https://pos.bykor.co/signup"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center rounded-md border border-border px-4 py-2 text-sm font-semibold text-foreground transition-colors hover:border-primary"
+            >
+              Registrarse
+            </a>
+          )}
           <a
             href="https://wa.me/573013270026"
             target="_blank"
@@ -334,17 +339,19 @@ export default function Header() {
                 </a>
               </li>
             ))}
-            <li className="py-1">
-              <a
-                href="https://pos.bykor.co/signup"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={closeMobileMenu}
-                className="block rounded-md border border-border px-4 py-2 text-center text-sm font-semibold text-foreground transition-colors hover:border-primary"
-              >
-                Registrarse
-              </a>
-            </li>
+            {isPosPage && (
+              <li className="py-1">
+                <a
+                  href="https://pos.bykor.co/signup"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={closeMobileMenu}
+                  className="block rounded-md border border-border px-4 py-2 text-center text-sm font-semibold text-foreground transition-colors hover:border-primary"
+                >
+                  Registrarse
+                </a>
+              </li>
+            )}
             <li className="py-1">
               <a
                 href="https://wa.me/573013270026"

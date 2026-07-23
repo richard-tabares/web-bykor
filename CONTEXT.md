@@ -82,3 +82,11 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Header:** agregados iconos Lucide a items de listas en megamenús de productos y servicios (columna izquierda); `gap-0.5` → `gap-2`
 - **POS Page:** nueva página `/productos/pos` con 8 componentes (Hero con mockup tablet, Stats bar, Comparativa Antes/DynoPOS, Features grid, Hardware banner cross-selling, Pricing con toggle mensual/anual y 3 planes, FAQ accordion, CTA banner neón con WhatsApp); 11 iconos Lucide agregados a `Icon.jsx`; hash links migrados a absolutos (`/#seccion`) para navegación multi-página; "Más información" en ProductsSection apunta a `/productos/pos`
 - **Header:** reemplazado CTA único por dos botones en fila ("Más información" → `/productos/pos` + "Demo Gratis" → `/#contacto`) en megamenú de productos; agregado campo `ctaSecondary` a `products.json`
+- **Header:** agregado botón "Registrarse" → `pos.bykor.co/signup` (desktop + mobile)
+- **POS Hero:** CTA primario cambiado a "Crear Cuenta" → `pos.bykor.co/signup`; fondo actualizado a patrón de puntos cyan; iconos mockup a color accent
+- **POS Stats:** emojis eliminados de valores; agregado Linux a multi-dispositivo
+- **POS Features:** títulos y descripciones ajustados
+- **POS Hardware:** grid background eliminado; emoji quitado de CTA
+- **POS Pricing:** reestructurado a plan único con 3 periodicidades (Mensual $39.000, Trimestral $99.900 destacado, Anual $359.000); eliminado toggle; CTAs a `pos.bykor.co/signup`
+- **POS FAQ:** ampliado de 4 a 10 preguntas; eliminada pregunta sobre internet
+- **POS CTA:** sombra reemplazada por `border-accent`; botones intercambiados ("Crear Cuenta" primario, "Agendar Demo" secundario)
