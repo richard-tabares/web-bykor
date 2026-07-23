@@ -1,6 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
+import { ArrowRight } from 'lucide-react'
 import { SectionHeading } from '@/components/SectionHeading'
 import { Icon } from '@/components/Icon'
 import { contentService } from '@/lib/data/content-service'
@@ -36,6 +37,13 @@ export default function ServicesSection() {
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
                 {service.description}
               </p>
+              <a
+                href={service.cta.href}
+                className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-primary transition-opacity hover:opacity-80"
+              >
+                {service.cta.label}
+                <ArrowRight className="h-3.5 w-3.5" />
+              </a>
             </motion.article>
           ))}
         </div>

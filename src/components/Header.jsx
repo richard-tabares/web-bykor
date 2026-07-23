@@ -343,10 +343,10 @@ export default function Header() {
                     ))}
                   </ul>
                   <a
-                    href={hoveredService.cta.href}
+                    href="/#servicios"
                     className="group mt-6 inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary"
                   >
-                    {hoveredService.cta.label}
+                    Ver más
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
                   </a>
                 </div>
@@ -390,7 +390,7 @@ export default function Header() {
                       ).map((item) => (
                         <a
                           key={item.id}
-                          href={item.cta.href}
+                          href={link.href === '/#productos' ? item.cta.href : '/#servicios'}
                           onClick={closeMobileMenu}
                           className="flex items-center gap-2 rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-card hover:text-primary"
                         >
