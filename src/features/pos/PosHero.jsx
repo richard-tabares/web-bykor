@@ -82,7 +82,7 @@ export default function PosHero() {
           >
             <div className="relative mx-auto aspect-[4/3] max-w-md rounded-2xl border border-border bg-card p-4 shadow-2xl shadow-primary/5">
               <div className="mb-4 flex items-center justify-between text-xs text-muted-foreground">
-                <span>DynoPOS</span>
+                <span className="font-bold text-accent">DynoPOS</span>
                 <div className="flex items-center gap-2">
                   <span className="inline-flex h-1.5 w-1.5 rounded-full bg-green-400" />
                   En línea
