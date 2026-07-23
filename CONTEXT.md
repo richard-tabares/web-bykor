@@ -93,3 +93,5 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Header:** botón "Registrarse" condicional a `usePathname() === '/productos/pos'`; eliminado "Más información" de ProductsSection
 - **Header mobile:** menú ocupa `min-h-[calc(100dvh-4rem)]`; Servicios y Productos con submenú expandible (`expandedMobileSection`) mostrando items con icono y CTA; botón Hablemos `w-full` con `py-3`
 - **Products:** renombrado "Sistema POS" → "DynoPOS" en `products.json`; resaltado nombre de marca en mockup del hero POS (`font-bold text-accent`)
+- **Header:** nav links cambian a `text-accent` según sección visible vía IntersectionObserver (`rootMargin: -80px 0px -50% 0px`); en `/productos/pos` se marca "Productos" como activo
+- **Hero:** CTA secundario actualizado de "Ver nuestro POS" → "Ver nuestro Sistema POS"

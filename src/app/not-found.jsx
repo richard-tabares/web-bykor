@@ -1,5 +1,9 @@
 import Link from 'next/link'
 
+export const metadata = {
+  title: '404 — Página no encontrada | Bykor',
+}
+
 export default function NotFound() {
   return (
     <div className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
