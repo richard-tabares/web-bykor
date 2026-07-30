@@ -4,13 +4,13 @@
 -[] agregar cotizar en linea
 
 ## Por hacer
--[] seccion dedica a cada producto
 -[] cotizador en linea
--[] 
+-[] agregar servicios de automatizacion de procesos, agentes de whatsapp, chatbots, etc
 
 ## En progreso
 
 ## Finalizado
+-[]x seccion dedica a cada producto
 -[x] crea un megamenu para el menu de servicios con el mismo estilo que el menu de productos
 -[x] el formularioa de contacto debe mandar correo a bykorsoft
 -[x] Actualiza informacion general

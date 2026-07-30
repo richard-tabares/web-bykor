@@ -1,4 +1,5 @@
 import { Space_Grotesk, Inter } from 'next/font/google'
+import { GoogleAnalytics } from '@next/third-parties/google'
 import './globals.css'
 
 const spaceGrotesk = Space_Grotesk({
@@ -20,6 +21,9 @@ export const metadata = {
   title: 'Bykor — Creamos el software que tu negocio necesita',
   description:
     'Desarrollo de software a la medida, sitios web y productos digitales para que tu negocio deje de perder tiempo. Código limpio, entregas rápidas.',
+  verification: {
+    google: 'yGuksA1KKpzR87_z9D-nL12kE1tCaeWyp45GvB4pHfA',
+  },
   icons: {
     icon: '/favicon.svg',
     apple: '/favicon.svg',
@@ -81,6 +85,7 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         {children}
+        <GoogleAnalytics gaId="G-6L7GEY2X9W" />
       </body>
     </html>
   )

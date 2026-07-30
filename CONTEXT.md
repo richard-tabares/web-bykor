@@ -101,3 +101,5 @@ Proceso es una sección visible en la página pero no aparece en el menú.
 - **Sitemap (`app/sitemap.js`):** generación dinámica con rutas `/` y `/productos/pos`
 - **robots.txt:** creado con `Allow: /` + `Sitemap`
 - **404 (`not-found.jsx`):** metadata con `title` propio
+- **Header:** CTA de megamenú servicios cambiado a "Ver más" → `/#servicios` (columna derecha); menú mobile servicios linkea a `/#servicios`
+- **ServicesSection:** cada card ahora muestra su CTA específico (`service.cta.label`) → `/#contacto`
